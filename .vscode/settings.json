@@ -1,0 +1,6 @@
+{
+    "debug.enableStatusBarColor": false,
+    "DockerRun.DisableDockerrc": true,
+    "Codegeex.RepoIndex": true,
+    "cmake.sourceDirectory": "D:/shopease/linux"
+}
